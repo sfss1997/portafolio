@@ -491,3 +491,12 @@ a {
     align-items: flex-start;
   }
 }
+
+@media print {
+  .navbar, .hero-actions, .contact-actions {
+    display: none;
+  }
+  .section, .hero {
+    padding: 28px 0;
+  }
+}
